@@ -1,3 +1,3 @@
-Welcome, traveler!
-This is our home page, for our game project DandleStone - A 2D Platformer Battle Arena. 
-We use Java FXGL and Tiled Map Editor for our design.
+Velkommen, rejsende!
+Dette er vores main page, til vores spil projekt, Dandlestone - Et 2D Platformer Battle Arena. Vi bruger Java FXGL ([AlmasB]) og Tiled Map Editor til vores design.
+
